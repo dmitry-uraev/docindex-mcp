@@ -1,0 +1,44 @@
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10"]
+build-backend = "uv_build"
+
+[project]
+name = "docindex-mcp"
+version = "0.3.0"
+description = "Build searchable documentation indexes and serve them over MCP"
+authors = [{ name = "Dmitry Uraev", email = "uraev.dima@yandex.ru" }]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "docutils>=0.21,<1",
+    "mcp>=2.2,<3",
+    "pydantic>=2,<3",
+    "sphinx>=8.2,<10",
+    "sqlalchemy>=2.0,<3",
+    "uvicorn>=0.31,<1",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Documentation",
+]
+
+[project.optional-dependencies]
+docs = ["pydata-sphinx-theme>=0.16,<1"]
+dev = ["ruff>=0.11,<1"]
+
+[project.urls]
+Documentation = "https://dmitry-uraev.github.io/docindex-mcp/"
+Repository = "https://github.com/dmitry-uraev/docindex-mcp"
+Issues = "https://github.com/dmitry-uraev/docindex-mcp/issues"
+
+[project.scripts]
+docindex-mcp = "docindex_mcp.cli:main"
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.uv.build-backend]
+source-include = ["tests/**", "docs/**", "examples/**", "CONTRIBUTING.md"]
