@@ -19,7 +19,12 @@ from .models import Base, Block, Document, Link, Section
 logger = logging.getLogger(__name__)
 
 
-_CORE_TABLES: Sequence = (Document.__table__, Section.__table__, Block.__table__, Link.__table__)
+_CORE_TABLES: Sequence = (
+    Document.__table__,
+    Section.__table__,
+    Block.__table__,
+    Link.__table__,
+)
 _SYSTEM_TABLES = (
     "CREATE TABLE metadata (key TEXT PRIMARY KEY, value TEXT NOT NULL)",
     "CREATE TABLE extensions (name TEXT PRIMARY KEY)",
