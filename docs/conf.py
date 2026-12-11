@@ -4,7 +4,7 @@ import os
 from importlib.metadata import version as distribution_version
 
 project = "docindex-mcp"
-release = distribution_version(project)
+release = distribution_version("docindex-mcp-server")
 version = release
 language = "en"
 root_doc = "index"

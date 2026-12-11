@@ -3,7 +3,7 @@
 [![Documentation build](https://github.com/dmitry-uraev/docindex-mcp/actions/workflows/docs.yml/badge.svg?branch=main)](https://dmitry-uraev.github.io/docindex-mcp/)
 [![Build and tests](https://github.com/dmitry-uraev/docindex-mcp/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/dmitry-uraev/docindex-mcp/actions/workflows/quality.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue?logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![PyPI](https://img.shields.io/pypi/v/docindex-mcp)](https://pypi.org/project/docindex-mcp/)
+[![PyPI](https://img.shields.io/pypi/v/docindex-mcp-server)](https://pypi.org/project/docindex-mcp-server/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/dmitry-uraev/docindex-mcp/blob/main/LICENSE)
 
 ![docindex-mcp builds a SQLite index from rST files and serves MCP tools to agents](https://raw.githubusercontent.com/dmitry-uraev/docindex-mcp/main/docs/images/docindex-flow.png)
@@ -19,7 +19,7 @@ search the text, browse page outlines, and read sections.
 ## Installation
 
 ```sh
-pip install docindex-mcp
+pip install docindex-mcp-server
 ```
 
 ## Quick start

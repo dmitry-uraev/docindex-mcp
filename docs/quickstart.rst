@@ -8,7 +8,7 @@ Install from PyPI with Python 3.11 or later.
 
 .. code-block:: shell
 
-   pip install docindex-mcp
+   pip install docindex-mcp-server
 
 Build an index
 --------------

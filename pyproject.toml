@@ -3,7 +3,7 @@ requires = ["uv_build>=0.9.18,<0.10"]
 build-backend = "uv_build"
 
 [project]
-name = "docindex-mcp"
+name = "docindex-mcp-server"
 version = "0.3.0"
 description = "Build searchable documentation indexes and serve them over MCP"
 authors = [{ name = "Dmitry Uraev", email = "uraev.dima@yandex.ru" }]
@@ -44,4 +44,5 @@ target-version = "py311"
 select = ["E4", "E7", "E9", "F"]
 
 [tool.uv.build-backend]
+module-name = "docindex_mcp"
 source-include = ["tests/**", "docs/**", "examples/**", "CONTRIBUTING.md"]
