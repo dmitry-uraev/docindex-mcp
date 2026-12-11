@@ -12,8 +12,10 @@ Turn reStructuredText documentation into a searchable MCP server. Build a
 SQLite index from plain rST files or a Sphinx project, then let MCP clients
 search the text, browse page outlines, and read sections.
 
+- Lightweight, yet efficient: no embedding models required.
+- Includes predefined tools for documentation navigation and search.
 - Run locally over stdio or serve an index over Streamable HTTP.
-- Add custom data and MCP tools through Python extensions.
+- Supports custom data and MCP tools through Python extensions.
 - Build once and serve the same index wherever it is needed.
 
 ## Installation
